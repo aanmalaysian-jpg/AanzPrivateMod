@@ -1,12 +1,12 @@
 format = 4
-id = "github.com/QYCottage/BedrockTools"
-version = "1.5.18"
+id = "https://github.com"
+version = "1.0.0"
 
 [info]
-name = "BedrockTools"
-description = "Utility, HUD, player, and visual modules for Minecraft Bedrock on Android."
+name = "Aanz Prvt Client"
+description = "Custom utility, HUD, player, and visual client for Minecraft Bedrock on Android."
 tags = ["utility", "hud", "visual"]
-logo = "https://raw.githubusercontent.com/QYCottage/BedrockTools/refs/heads/main/assets/bedrocktools.png"
+logo = "https://githubusercontent.com"
 
 [[variants.""]]
 side = "client"
@@ -14,4 +14,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/BedrockTools.mcmod"]
+urls = ["https://{{id}}/releases/download/v{{version}}/aanz_prvtclient.mcmod"]
